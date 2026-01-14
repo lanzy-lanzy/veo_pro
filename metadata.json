@@ -1,0 +1,6 @@
+{
+  "name": "Veo Pro Studio",
+  "description": "Professional-grade cinematic video generator with storyboard management. Powered by Google Veo 3.1.",
+  "requestFramePermissions": [],
+  "prompt": "A professional cinematic storyboard tool for creating high-fidelity promotional videos."
+}
